@@ -1,0 +1,143 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #e2e8f0;
+  background: linear-gradient(135deg, #0a1120, #0f172a);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  color: #f8fafc;
+}
+
+.navbar-custom {
+  background: linear-gradient(90deg, #0a1120, #0f172a);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #38bdf8 !important;
+  letter-spacing: 1px;
+}
+
+.navbar-custom .nav-link {
+  position: relative;
+  color: #e2e8f0 !important;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+.navbar-custom .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-custom .btn {
+  border-radius: 25px;
+  border-color: #38bdf8;
+  color: #38bdf8;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .btn:hover {
+  background: #38bdf8;
+  color: #0a1120;
+}
+
+.dropdown-item:hover,
+ .dropdown-item:focus {
+     color: #38bdf8;
+     border-left: 2px solid;
+     border-left-color: #38bdf8;
+     transform: translateX(1px);
+ }
+ 
+
+.quote-section {
+  background: #0a1120;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;
+}
+
+.quote-text {
+  color: #f8fafc;
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  max-width: 800px;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+.quote-author {
+  color: #38bdf8;
+  font-size: 1.2rem;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+.map-container {
+  margin-top: 40px;
+  background-color: #0f172a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.map-container iframe {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.footer {
+  background: linear-gradient(90deg, #0a1120, #0f172a);
+  color: #e2e8f0;
+  padding: 3rem 1rem 1rem;
+}
+
+.footer h2, .footer h4 {
+  color: #f8fafc;
+  margin-bottom: 1rem;
+}
+
+.footer a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer a:hover {
+  color: #38bdf8;
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #1e293b;
+  padding-top: 1rem;
+  color: #94a3b8;
+}
+
+

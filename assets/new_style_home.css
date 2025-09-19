@@ -1,0 +1,248 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #e2e8f0;
+  background: linear-gradient(135deg, #0a1120, #0f172a);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  color: #f8fafc;
+}
+
+.navbar-custom {
+  background: linear-gradient(90deg, #0a1120, #0f172a);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #38bdf8 !important;
+  letter-spacing: 1px;
+}
+
+.navbar-custom .nav-link {
+  position: relative;
+  color: #e2e8f0 !important;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #38bdf8 !important;
+}
+
+.navbar-custom .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-custom .btn {
+  border-radius: 25px;
+  border-color: #38bdf8;
+  color: #38bdf8;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom .btn:hover {
+  background: #38bdf8;
+  color: #0a1120;
+}
+
+.dropdown-item:hover,
+ .dropdown-item:focus {
+     color: #38bdf8;
+     border-left: 2px solid;
+     border-left-color: #38bdf8;
+     transform: translateX(1px);
+ }
+ 
+.carousel-item {
+  position: relative;
+  height: 90vh;
+  min-height: 500px;
+  transition: opacity 1s ease-in-out;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(10, 17, 32, 0.85));
+  text-align: center;
+  padding: 20px;
+  opacity: 0;
+  animation: fadeInUp 1.5s ease-out forwards;
+}
+
+.carousel-caption h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: #f8fafc;
+  text-shadow: 0px 4px 12px rgba(0, 0, 0, 0.8);
+}
+
+.carousel-caption p {
+  font-size: 1.3rem;
+  margin-top: 15px;
+  color: #cbd5e1;
+}
+
+.carousel-caption .btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 30px;
+  background: #38bdf8;
+  color: #0a1120;
+  font-weight: 600;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+  transition: all 0.3s ease;
+}
+
+.carousel-caption .btn:hover {
+  background: #0a1120;
+  color: #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.9);
+}
+
+section.bg-light {
+  background: #1e293b !important;
+}
+
+section.bg-light p {
+  color: #cbd5e1;
+}
+
+.card {
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  opacity: 0;
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border: 1px solid #38bdf8;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.card-title {
+  color: #38bdf8;
+  font-size: 1.3rem;
+}
+
+.card-text {
+  color: #e2e8f0;
+}
+
+.testimonial {
+  background: linear-gradient(135deg, #0a1120, #1e293b);
+  padding: 5rem 0;
+}
+
+.testimonial .card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.testimonial .card:hover {
+  border: 1px solid #38bdf8;
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.8);
+}
+
+.testimonial .card p {
+  font-style: italic;
+  color: #f1f5f9;
+}
+
+.testimonial .card h5 {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #38bdf8;
+}
+
+.footer {
+  background: linear-gradient(90deg, #0a1120, #0f172a);
+  color: #e2e8f0;
+  padding: 3rem 1rem 1rem;
+}
+
+.footer h2, .footer h4 {
+  color: #f8fafc;
+  margin-bottom: 1rem;
+}
+
+.footer a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer a:hover {
+  color: #38bdf8;
+  padding-left: 4px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #1e293b;
+  padding-top: 1rem;
+  color: #94a3b8;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-caption h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  .carousel-caption .btn {
+    padding: 10px 25px;
+  }
+}

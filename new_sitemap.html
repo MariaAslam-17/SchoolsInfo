@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SchoolsInfo - SiteMap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="assets/new_sitemap.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="index.html">SchoolsInfo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon text-light"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="mx-auto">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                About Schools
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <h6 class="dropdown-header">School Information</h6>
+                </li>
+                <li><a class="dropdown-item" href="ASRA PRIMARY SCHOOL.html">Primary Schools</a></li>
+                <li><a class="dropdown-item" href="ASRA SECONDARY SCHHOL.html">Secondary Schools</a></li>
+                <li><a class="dropdown-item" href="ASRA HIGHSCHOOL.html">High Schools</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Location Info
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <h6 class="dropdown-header">Campus Locations</h6>
+                </li>
+                <li><a class="dropdown-item" href="new_campus_maps.html">Campus Maps</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link" href="new_sitemap.html">Site Map</a></li>
+            <li class="nav-item"><a class="nav-link" href="new_contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="new_about.html">About Us</a></li>
+          </ul>
+        </div>
+        
+      </div>
+    </div>
+  </nav>
+
+  <div class="container24">
+    <h2 class="section-title">Site Map</h2>
+
+    <div class="sitemap-container">
+      <div class="sitemap-card m-5">
+        <i class="bi bi-house-door"></i>
+        <h3>Home</h3>
+        <p>Welcome to SchoolsInfo, your trusted partner in school decisions.</p>
+        <a href="index.html">Go to Home</a>
+      </div>
+
+      <div class="sitemap-card m-5">
+        <i class="bi bi-clipboard-check"></i>
+        <h3>About Schools</h3>
+        <p>Explore essential information about schools in various categories.</p>
+        <a href="new_about.html">Learn More</a>
+      </div>
+
+      <div class="sitemap-card m-5">
+        <i class="bi bi-map"></i>
+        <h3>Campus Maps</h3>
+        <p>Find detailed campus maps to navigate easily through school locations.</p>
+        <a href="new_campus_maps.html">Explore Maps</a>
+      </div>
+
+      <div class="sitemap-card m-5">
+        <i class="bi bi-file-earmark-person"></i>
+        <h3>Contact</h3>
+        <p>Get in touch with us for more information or assistance.</p>
+        <a href="new_contact.html">Contact Us</a>
+      </div>
+
+      <div class="sitemap-card m-5">
+        <i class="bi bi-info-circle"></i>
+        <h3>About Us</h3>
+        <p>Learn more about the SchoolsInfo platform and our mission.</p>
+        <a href="new_about.html">About Us</a>
+      </div>
+
+      <div class="sitemap-card m-5">
+        <i class="bi bi-pencil-square"></i>
+        <h3>Terms & Privacy</h3>
+        <p>Review our privacy policy and terms of use for a transparent experience.</p>
+        <a href="new_privacy.html">Privacy Policy</a>
+        <a href="new_terms.html">Terms of Use</a>
+      </div>
+
+      <div class="sitemap-card m-5">
+        <i class="bi bi-geo-alt"></i>
+        <h3>Get My Location</h3>
+        <p>Click to get your current geographic location.</p>
+        <button id="getLocationBtn" class="btn btn-info">Get My Location</button>
+        <p id="location"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container container d-flex flex-wrap justify-content-between">
+      <div class="footer-column mb-4">
+        <h2>SchoolsInfo</h2>
+        <p>Your trusted partner for smarter school decisions.</p>
+      </div>
+      <div class="footer-column mb-4">
+        <h4>Resources</h4>
+        <ul class="list-unstyled">
+          <li><a href="new_privacy.html">Privacy Policy</a></li>
+          <li><a href="new_terms.html">Terms of Use</a></li>
+          <li><a href="new_contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column mb-4">
+        <h4>Information</h4>
+        <p><a href="mailto:schoolsinfo@gmail.com">schoolsinfo@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2025 SchoolsInfo. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <script>
+  document.getElementById('getLocationBtn').addEventListener('click', function() {
+    // Check if geolocation is available in the browser
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(showPosition, showError);
+    } else {
+      document.getElementById('location').innerHTML = "Geolocation is not supported by this browser.";
+    }
+  });
+
+  function showPosition(position) {
+    var latitude = position.coords.latitude;
+    var longitude = position.coords.longitude;
+
+    // Display the location
+    document.getElementById('location').innerHTML = "Latitude: " + latitude + "<br>Longitude: " + longitude;
+
+    // Optionally, use the coordinates to display a map (e.g., using Google Maps)
+    // Example: Load a Google Map with the given coordinates
+    var mapUrl = "https://www.google.com/maps?q=" + latitude + "," + longitude;
+    document.getElementById('location').innerHTML += "<br><a href='" + mapUrl + "' target='_blank'>View on Google Maps</a>";
+  }
+
+  function showError(error) {
+    switch(error.code) {
+      case error.PERMISSION_DENIED:
+        document.getElementById('location').innerHTML = "User denied the request for Geolocation.";
+        break;
+      case error.POSITION_UNAVAILABLE:
+        document.getElementById('location').innerHTML = "Location information is unavailable.";
+        break;
+      case error.TIMEOUT:
+        document.getElementById('location').innerHTML = "The request to get user location timed out.";
+        break;
+      case error.UNKNOWN_ERROR:
+        document.getElementById('location').innerHTML = "An unknown error occurred.";
+        break;
+    }
+  }
+</script>
+
+</body>
+
+</html>

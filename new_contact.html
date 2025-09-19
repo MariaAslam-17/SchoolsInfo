@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchoolsInfo - Contact Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/new_style_contact.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">SchoolsInfo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon text-light"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="mx-auto">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                About Schools
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <h6 class="dropdown-header">School Information</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="ASRA PRIMARY SCHOOL.html">Primary Schools</a></li>
+                                <li><a class="dropdown-item" href="ASRA SECONDARY SCHHOL.html">Secondary Schools</a></li>
+                                <li><a class="dropdown-item" href="ASRA HIGHSCHOOL.html">High Schools</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Location Info
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <h6 class="dropdown-header">Campus Locations</h6>
+                                </li>
+                                <li><a class="dropdown-item" href="new_campus_maps.html">Campus Maps</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="new_sitemap.html">Site Map</a></li>
+                        <li class="nav-item"><a class="nav-link" href="new_contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="new_about.html">About Us</a></li>
+                    </ul>
+                </div>
+              
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card shadow-lg border-0 rounded">
+                    <div class="card-body p-4">
+                        <h2 class="text-center mb-4">Contact Us</h2>
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your email address"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Your Message</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Your message here..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault(); // Form turant submit na ho
+    
+            let nameField = document.getElementById("name");
+            let nameValue = nameField.value.trim();
+    
+            // Sirf letters aur spaces allow hain
+            let namePattern = /^[A-Za-z\s]+$/;
+    
+            if (!namePattern.test(nameValue)) {
+                alert("The full name must contain only alphabets (no numbers or symbols).");
+                nameField.focus();
+                return false;
+            }
+    
+            // Agar sab sahi hai to form submit ho
+            alert("Form submitted successfully!");
+            this.submit();
+        });
+    </script>
+    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container container d-flex flex-wrap justify-content-between">
+            <div class="footer-column mb-4">
+                <h2>SchoolsInfo</h2>
+                <p>Your trusted partner for smarter school decisions.</p>
+            </div>
+            <div class="footer-column mb-4">
+                <h4>Resources</h4>
+                <ul class="list-unstyled">
+                    <li><a href="new_privacy.html">Privacy Policy</a></li>
+                    <li><a href="new_terms.html">Terms of Use</a></li>
+                    <li><a href="new_contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column mb-4">
+                <h4>Information</h4>
+                <p><a href="mailto:schoolsinfo@gmail.com">schoolsinfo@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © 2025 SchoolsInfo. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
